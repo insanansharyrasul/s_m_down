@@ -89,3 +89,15 @@ Skrip hanya membaca cookies saat mengunduh dan tidak menyimpannya.
 - Baca pesan di bawah progress bar.
 - Situs sering berubah. Ambil yt-dlp terbaru dengan `uv run --refresh --upgrade dl.py`.
 - Cek pilihan dropdown tanpa mengunduh: `uv run dl.py --selftest`.
+
+## Sticker
+
+GUI (QML) untuk memotong video atau GIF menjadi MP4 512x512, bahan stiker WhatsApp. Butuh `uv` dan ffmpeg.
+
+```
+chmod +x sticker.py
+ln -s "$PWD/sticker.py" ~/.local/bin/sticker
+sticker video.mp4
+```
+
+Tarik pratinjau untuk menggeser kotak, scroll untuk zoom, atur detik mulai dan durasi, lalu klik **Simpan video**. `sticker.py` dan `sticker.qml` harus berada di folder yang sama. Tes: `sticker --test`.
